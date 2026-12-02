@@ -81,7 +81,8 @@ Soy un **desarrollador de software en formación**, con conocimientos en **desar
 ## 📫 **Contacto**
 
 - **LinkedIn**: [Adrián Real Palacios](https://www.linkedin.com/in/adrián-real-aa12a3246/)  
-- **Email**: [adrianreal234@gmail.com](mailto:adrianreal234@gmail.com)  
+- **Email**: [adrianreal234@gmail.com](mailto:adrianreal234@gmail.com)
+- **CV Web**: [https://adrianrealweb.vercel.app](https://adrianrealweb.vercel.app)
 
 ---
 
