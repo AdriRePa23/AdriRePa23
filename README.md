@@ -16,7 +16,7 @@ Soy un **desarrollador de software en formación**, con conocimientos en **desar
   *SAFA Nuestra Señora de los Reyes*  
   *Sept 2021 - Junio 2023*  
 
-- **C.S. Desarrollo de Aplicaciones Web** *(En curso)*  
+- **C.S. Desarrollo de Aplicaciones Web** **  
   *IES Velázquez*  
   *Sept 2024 - Junio 2025*  
 
